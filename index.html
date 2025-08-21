@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="left-column">
+        <div class="controls">
+          <div class="options">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search businesses..."
+            />
+            <select id="categoryFilter"></select>
+          </div>
+          <div class="sidebar" id="businessList"></div>
+        </div>
+      </div>
+      <div id="map"></div>
+    </main>
+  </body>
+</html>
